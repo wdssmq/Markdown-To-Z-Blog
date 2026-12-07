@@ -6,7 +6,11 @@
 
 ---start---
 
-## 目录 -  2026 年 12 月 04 日 更新
+## 目录 -  2026 年 12 月 07 日 更新
+
+[「VSCode 笔记」Git: Host key verification failed](https://www.wdssmq.com/post/20201216004.html "「VSCode 笔记」Git: Host key verification failed")
+
+[「折腾」Docker 化安装 Z-BlogPHP](https://www.wdssmq.com/post/20120817544.html "「折腾」Docker 化安装 Z-BlogPHP")
 
 [用 git-filter-repo 拆分仓库历史](https://www.wdssmq.com/post/20221027545.html "用 git-filter-repo 拆分仓库历史")
 
@@ -14,15 +18,15 @@
 
 [「言说」无法掌控的代码](https://www.wdssmq.com/post/20190520073.html "「言说」无法掌控的代码")
 
-[「真·碎碎念」2021/05/31 ~ 2021/06/06](https://www.wdssmq.com/post/20210608249.html "「真·碎碎念」2021/05/31 ~ 2021/06/06")
-
 [「真·碎碎念」2021/06/07 ~ 2021/06/13](https://www.wdssmq.com/post/20210820119.html "「真·碎碎念」2021/06/07 ~ 2021/06/13")
+
+[「真·碎碎念」2021/05/31 ~ 2021/06/06](https://www.wdssmq.com/post/20210608249.html "「真·碎碎念」2021/05/31 ~ 2021/06/06")
 
 [「真·碎碎念」2021/11/15 ~ 2021/12/05](https://www.wdssmq.com/post/20190802017.html "「真·碎碎念」2021/11/15 ~ 2021/12/05")
 
-[「真·碎碎念」2021/08/23 ~ 2021/08/29](https://www.wdssmq.com/post/20200620382.html "「真·碎碎念」2021/08/23 ~ 2021/08/29")
-
 [「真·碎碎念」2021/08/30 ~ 2021/09/05](https://www.wdssmq.com/post/20191011022.html "「真·碎碎念」2021/08/30 ~ 2021/09/05")
+
+[「真·碎碎念」2021/08/23 ~ 2021/08/29](https://www.wdssmq.com/post/20200620382.html "「真·碎碎念」2021/08/23 ~ 2021/08/29")
 
 [「真·碎碎念」2021-07-28「特别篇」](https://www.wdssmq.com/post/20120641176.html "「真·碎碎念」2021-07-28「特别篇」")
 
@@ -77,10 +81,6 @@
 [「真·碎碎念」2021/12/27 ~ 2022/01/23](https://www.wdssmq.com/post/20200525772.html "「真·碎碎念」2021/12/27 ~ 2022/01/23")
 
 [「真·碎碎念」2021/07/26 ~ 2021/08/01](https://www.wdssmq.com/post/20210820126.html "「真·碎碎念」2021/07/26 ~ 2021/08/01")
-
-[「真·碎碎念」2021/05/17 ~ 2021/05/23](https://www.wdssmq.com/post/20100504832.html "「真·碎碎念」2021/05/17 ~ 2021/05/23")
-
-[「真·碎碎念」2022-08-06「特别篇」](https://www.wdssmq.com/post/20220325815.html "「真·碎碎念」2022-08-06「特别篇」")
 
 ---end---
 
