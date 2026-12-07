@@ -51,13 +51,17 @@ ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts
 
 ```bash
 cd ~/.ssh
-ssh-keygen -t ecdsa
+ssh-keygen -t ed25519
 # 列出.ssh文件夹的路径
 pwd
 # c/Users/用户名/.ssh
+
+# 使用 VSCode 打开公钥文件
+code id_ed25519.pub
+
 ```
 
-3、在对应路径中找到 `id_ecdsa.pub` ，使用编辑器打开，将其中的内容复制添加到 GitHub 账号中。
+3、将 `id_ed25519.pub` 文件中的内容复制到 GitHub 账号中对应的 SSH Key 配置页面。
 
 可点击链接直接添加：
 
@@ -79,6 +83,7 @@ RSA 算法已被认为不再安全（主要取决于密钥长度）；
 ssh-keygen -t ed25519
 # unknown key type ed25519
 ssh-keygen -t ecdsa
+
 ```
 
 --------------------

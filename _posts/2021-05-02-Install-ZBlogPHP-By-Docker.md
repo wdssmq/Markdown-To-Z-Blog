@@ -179,36 +179,6 @@ docker push wdssmq/zblogphp:latest
 
 ## 其他
 
-各种错误提示：
-
-· Warning: Permanently added 'github.com,192.30.255.113' (RSA) to the list of known hosts.
-
-解决：
-
-执行`ssh-keyscan -t rsa github.com >> ~/.ssh/known_hosts`；
-
-· Permission denied (publickey).
-
-解决：
-
-使用形如`git@github.com:zblogcn/zblogphp-tencent-openapp-docker.git`的地址进行连接但是没有配置「SSH Key」时会出现该提示；
-
-见下方`ssh-keygen`生成命令，然后将生成的`*.pub`内容填加至：[https://github.com/settings/ssh/new](https://github.com/settings/ssh/new "Add new SSH keys")；
-
-· ERROR: You're using an RSA key with SHA-1, which is no longer allowed. Please use a newer client or a different key type
-
-解决：
-
-RSA 算法已被认为不再安全（主要取决于密钥长度）；
-
-更直接的方法是更换算法为 ecdsa 或 ed25519，两者之间后者更安全，当然如果你的环境较旧，出现了`unknown key type ed25519`的提示，那么就选前者；
-
-```bash
-ssh-keygen -t ed25519
-# unknown key type ed25519
-ssh-keygen -t ecdsa
-```
-
 · Docker 网络相关
 
 更详细的说明见「[这个链接](https://www.wdssmq.com/post/20210820126.html "2021-08-07 17:58 笔记 | Docker 网络相关")」；
