@@ -65,6 +65,12 @@ pnpm install -g browser-sync
 # hexo
 pnpm install -g hexo-cli
 
+# Cloudflare CLI
+pnpm install -g cf
+
+# GitHub CLI (Windows)
+winget install --id GitHub.cli
+
 ```
 
 ### 参考
