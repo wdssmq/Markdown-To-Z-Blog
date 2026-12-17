@@ -18,27 +18,31 @@ zhihu: https://zhuanlan.zhihu.com/p/401916212
 
 [https://gitforwindows.org/](https://gitforwindows.org/ "https://gitforwindows.org/")
 
-~~msysGit 自带 UI 界面，满足基本的使用需求~~，或者在其基础上使用 TortoiseGit 或者 GitHub
-
 <!--more-->
 
 TortoiseGit 下载地址（语言包需另外下载）：
 
 [https://tortoisegit.org/download/](https://tortoisegit.org/download/ "https://tortoisegit.org/download/")
 
-### 其他
+### 安装教程
 
-两篇关于 Git 的教程：
+> GesF-Lib/git-tutorial · 水水的 Git 教程；
+>
+> [https://cnb.cool/GesF-Lib/git-tutorial](https://cnb.cool/GesF-Lib/git-tutorial "GesF-Lib/git-tutorial · 水水的 Git 教程；")
 
-图解 Git：[http://marklodato.github.io/visual-git-guide/index-zh-cn.html](http://marklodato.github.io/visual-git-guide/index-zh-cn.html "http://marklodato.github.io/visual-git-guide/index-zh-cn.html")
+**↑ 推荐 ↑**
 
-Git 简易使用指南：[http://www.bootcss.com/p/git-guide/](http://www.bootcss.com/p/git-guide/ "http://www.bootcss.com/p/git-guide/")
+> 图解 Git
+>
+> [https://marklodato.github.io/visual-git-guide/index-zh-cn.html](https://marklodato.github.io/visual-git-guide/index-zh-cn.html "图解 Git")
 
-其实还是建议使用 msysGit + TortoiseGit 的，后者可以实时监测文件改动，操作步骤要少很多，此外汉化也比较完全，，虽然我还是看不懂好多操作到底是干啥的。。可以自行搜索下其使用教程或者等我（？）另外写一篇。。。
+---------------------------------------------
 
 ### 安装步骤
 
-**2021 年 1 月 11 日：最新版安装流程已经有较大改动，1、4 两步的提示着重看下，其他默认就好。**
+**2026 年 12 月 17 日：下边内容已经过时，请参考上边链接。**
+
+**2021 年 01 月 11 日：最新版安装流程已经有较大改动，1、4 两步的提示着重看下，其他默认就好。**
 
 1、图 1~图 5 为安装过程，其中第 1 步和第 4 步时需要如图选择，其他默认
 
