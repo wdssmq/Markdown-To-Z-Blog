@@ -6,11 +6,21 @@
 
 ---start---
 
-## 目录 -  2026 年 12 月 16 日 更新
+## 目录 -  2026 年 12 月 17 日 更新
 
-[「备忘」那些需要全局安装的 node 包](https://www.wdssmq.com/post/20230103270.html "「备忘」那些需要全局安装的 node 包")
+[不被需要的碎碎念「无力吐槽」](https://www.wdssmq.com/post/20140829101.html "不被需要的碎碎念「无力吐槽」")
 
 [「VSCode 笔记」Git: Host key verification failed](https://www.wdssmq.com/post/20201216004.html "「VSCode 笔记」Git: Host key verification failed")
+
+[「备忘」Git 部署到 FTP](https://www.wdssmq.com/post/20150922705.html "「备忘」Git 部署到 FTP")
+
+[「折腾」VSCode 远程开发配置（Remote Development）](https://www.wdssmq.com/post/20201120519.html "「折腾」VSCode 远程开发配置（Remote Development）")
+
+[「图说」右键菜单栏工具什么的「2022-05」](https://www.wdssmq.com/post/20120915760.html "「图说」右键菜单栏工具什么的「2022-05」")
+
+[合并了 Typecho 文章到 Z-Blog](https://www.wdssmq.com/post/20200905897.html "合并了 Typecho 文章到 Z-Blog")
+
+[「备忘」那些需要全局安装的 node 包](https://www.wdssmq.com/post/20230103270.html "「备忘」那些需要全局安装的 node 包")
 
 [「折腾」Docker 化安装 Z-BlogPHP](https://www.wdssmq.com/post/20120817544.html "「折腾」Docker 化安装 Z-BlogPHP")
 
@@ -20,9 +30,9 @@
 
 [「言说」无法掌控的代码](https://www.wdssmq.com/post/20190520073.html "「言说」无法掌控的代码")
 
-[「真·碎碎念」2021/06/07 ~ 2021/06/13](https://www.wdssmq.com/post/20210820119.html "「真·碎碎念」2021/06/07 ~ 2021/06/13")
-
 [「真·碎碎念」2021/05/31 ~ 2021/06/06](https://www.wdssmq.com/post/20210608249.html "「真·碎碎念」2021/05/31 ~ 2021/06/06")
+
+[「真·碎碎念」2021/06/07 ~ 2021/06/13](https://www.wdssmq.com/post/20210820119.html "「真·碎碎念」2021/06/07 ~ 2021/06/13")
 
 [「真·碎碎念」2021/11/15 ~ 2021/12/05](https://www.wdssmq.com/post/20190802017.html "「真·碎碎念」2021/11/15 ~ 2021/12/05")
 
@@ -30,9 +40,9 @@
 
 [「真·碎碎念」2021/08/23 ~ 2021/08/29](https://www.wdssmq.com/post/20200620382.html "「真·碎碎念」2021/08/23 ~ 2021/08/29")
 
-[「真·碎碎念」2021-07-28「特别篇」](https://www.wdssmq.com/post/20120641176.html "「真·碎碎念」2021-07-28「特别篇」")
-
 [「真·碎碎念」2021/07/05 ~ 2021/07/11](https://www.wdssmq.com/post/20100330322.html "「真·碎碎念」2021/07/05 ~ 2021/07/11")
+
+[「真·碎碎念」2021-07-28「特别篇」](https://www.wdssmq.com/post/20120641176.html "「真·碎碎念」2021-07-28「特别篇」")
 
 [「真·碎碎念」2022/01/24 ~ 2022/02/27](https://www.wdssmq.com/post/20190705014.html "「真·碎碎念」2022/01/24 ~ 2022/02/27")
 
@@ -71,16 +81,6 @@
 [「真·碎碎念」2021/11/01 ~ 2021/11/14](https://www.wdssmq.com/post/20211115770.html "「真·碎碎念」2021/11/01 ~ 2021/11/14")
 
 [「真·碎碎念」2021/09/06 ~ 2021/09/12](https://www.wdssmq.com/post/20210913547.html "「真·碎碎念」2021/09/06 ~ 2021/09/12")
-
-[「真·碎碎念」2022/02/28 ~ 2022/04/03](https://www.wdssmq.com/post/20220405245.html "「真·碎碎念」2022/02/28 ~ 2022/04/03")
-
-[「真·碎碎念」2024/01/01 ~ 2024/12/08](https://www.wdssmq.com/post/20241209108.html "「真·碎碎念」2024/01/01 ~ 2024/12/08")
-
-[「真·碎碎念」2021/04/26 ~ 2021/05/02](https://www.wdssmq.com/post/20100305398.html "「真·碎碎念」2021/04/26 ~ 2021/05/02")
-
-[「真·碎碎念」2021/12/06 ~ 2021/12/26](https://www.wdssmq.com/post/20140830728.html "「真·碎碎念」2021/12/06 ~ 2021/12/26")
-
-[「真·碎碎念」2021/12/27 ~ 2022/01/23](https://www.wdssmq.com/post/20200525772.html "「真·碎碎念」2021/12/27 ~ 2022/01/23")
 
 ---end---
 
