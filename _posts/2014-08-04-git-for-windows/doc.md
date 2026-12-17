@@ -16,7 +16,9 @@ zhihu: https://zhuanlan.zhihu.com/p/401916212
 
 在 Windows 中使用 Git 需要安装 msysGit：
 
-[https://gitforwindows.org/](https://gitforwindows.org/ "https://gitforwindows.org/")
+Git - Install for Windows：
+
+[https://git-scm.com/install/windows](https://git-scm.com/install/windows "Git - Install for Windows")
 
 <!--more-->
 
