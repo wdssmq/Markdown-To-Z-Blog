@@ -1,12 +1,12 @@
 ---
-title: 「言说」从 GesF-AGG 里读出的「我」
+title: 「AI 说」从 GesF-AGG 里读出的「我」
 date: 2026-12-23 14:47:33
 tags:
  - 言说
  - 咸鱼
  - AI
 categories:
- - 杂七杂八
+ - 往物语
 id: 3099
 alias: 20200907721
 ---
