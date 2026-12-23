@@ -8,7 +8,7 @@
 
 ## 目录 -  2026 年 12 月 23 日 更新
 
-[「言说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html "「言说」从 GesF-AGG 里读出的「我」")
+[「AI 说」从 GesF-AGG 里读出的「我」](https://www.wdssmq.com/post/20200907721.html "「AI 说」从 GesF-AGG 里读出的「我」")
 
 [「备忘」msysGit 安装及使用](https://www.wdssmq.com/post/20140804123.html "「备忘」msysGit 安装及使用")
 
