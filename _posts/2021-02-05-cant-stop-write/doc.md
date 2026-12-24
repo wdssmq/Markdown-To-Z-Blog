@@ -103,7 +103,9 @@ wdssmq/Markdown-To-Z-Blog: 使用 GitHub Actions + Markdown 更新 Z-Blog 博客
 
 关于封面图是啥可以自己去看，重要的是在这一期有下边的内容：
 
-![001](https://i.loli.net/2021/02/05/gn1zQcLuZEeJ9Xw.png "001")
+![001](./001.png "001")
+
+<!-- ![001](https://i.loli.net/2021/02/05/gn1zQcLuZEeJ9Xw.png "001") -->
 
 而我正好在昨天写了一篇：
 

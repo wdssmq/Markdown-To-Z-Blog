@@ -26,7 +26,7 @@ alias: 20220412172
 
 ### 效果图
 
-![2022-04.png](https://s2.loli.net/2022/04/14/KB4pRyDHFdYtS1l.png)
+<!-- 已删除 -->
 
 复制效果示意：
 

@@ -59,8 +59,8 @@ done
 
 ### 演示
 
-<!-- ![001.gif](001.gif "001.gif") -->
-![001.gif](https://i.loli.net/2021/03/08/fjMPeRHJFsagIxp.gif)
+![001.gif](./001.gif "001.gif")
+<!-- ![001.gif](https://i.loli.net/2021/03/08/fjMPeRHJFsagIxp.gif) -->
 
 
 ### 广告时间

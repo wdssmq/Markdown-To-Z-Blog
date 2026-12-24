@@ -35,7 +35,9 @@ cnblogs: https://www.cnblogs.com/wdssmq/p/15056067.html
 
 ↓ 效果如下图
 
-![001.png](https://i.loli.net/2021/07/24/7UFivqolMYOpyxw.png)
+![001.png](./001.png "001.png")
+
+<!-- ![001.png](https://i.loli.net/2021/07/24/7UFivqolMYOpyxw.png) -->
 
 ```js
 function fnGetCDNUrl(url) {
