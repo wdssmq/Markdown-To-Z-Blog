@@ -46,7 +46,7 @@ jianshu: https://www.jianshu.com/p/67b97eac7811
 
 `驱动程序`→`禁用设备`→`确定` ↓↓
 
-![003](https://i.loli.net/2020/12/23/mZMwRseUtHYpgAh.png)
+![003](https://i.loli.net/2020/12/23/mZMwRseUtHYpgAh.png "003")
 
 
 报毒提示 ↓↓

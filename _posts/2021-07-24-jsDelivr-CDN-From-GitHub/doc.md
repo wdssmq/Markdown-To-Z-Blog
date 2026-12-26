@@ -37,7 +37,7 @@ cnblogs: https://www.cnblogs.com/wdssmq/p/15056067.html
 
 ![001.png](./001.png "001.png")
 
-<!-- ![001.png](https://i.loli.net/2021/07/24/7UFivqolMYOpyxw.png) -->
+<!-- ![001.png](https://i.loli.net/2021/07/24/7UFivqolMYOpyxw.png "001.png") -->
 
 ```js
 function fnGetCDNUrl(url) {
