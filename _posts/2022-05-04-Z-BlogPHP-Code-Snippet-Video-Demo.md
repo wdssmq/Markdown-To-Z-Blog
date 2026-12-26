@@ -19,7 +19,7 @@ alias: 20220102004
 
 <!--more-->
 
-![](https://cdn.jsdelivr.net/gh/wdssmq/snippets@master/files/demo-vscode.gif)
+![demo-vscode](https://cdn.jsdelivr.net/gh/wdssmq/snippets@master/files/demo-vscode.gif)
 
 <iframe src="//player.bilibili.com/player.html?aid=553835694&bvid=BV1iv4y1K7iy&cid=711713769&page=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"> </iframe>
 

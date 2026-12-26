@@ -84,7 +84,7 @@ TortoiseGit 下载地址（语言包需另外下载）：
 
 4、见到如图 8 界面并且自动扫描目录下的文件，下次可直接在 test 文件夹中 右键>>Git UI Here 进入该界面或者在“版本库”菜单中创建个快捷方式到桌面。
 
-![](https://www.wdssmq.com/zb_users/upload/2014/8/2014080553662813.png "msysgit-008.png")
+![图8](https://www.wdssmq.com/zb_users/upload/2014/8/2014080553662813.png "msysgit-008.png")
 
 图 8 ↑
 
