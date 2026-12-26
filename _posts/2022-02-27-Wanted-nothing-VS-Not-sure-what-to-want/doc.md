@@ -14,7 +14,8 @@ alias: 20130802195
 
 至于什么是嘟特自己了解，「嘟特」是我自己的叫法，请搜索「Mastodon」；
 
-![001.png](https://s2.loli.net/2022/02/27/hM7IRqBSzNd4c5P.png "001.png")
+![001.png](001.png "001.png")
+<!-- ![001.png](https://s2.loli.net/2022/02/27/hM7IRqBSzNd4c5P.png "001.png") -->
 
 <!--more-->
 
@@ -28,11 +29,13 @@ alias: 20130802195
 
 「什么也不想要」就是女主在结局找到画家后所作出的表达，这种心境可能也是我一直想追求的吧；
 
-![002.png](https://s2.loli.net/2022/02/27/AvqpShk5Vbn1YEU.png "002.png")
+![002.png](002.png "002.png")
+<!-- ![002.png](https://s2.loli.net/2022/02/27/AvqpShk5Vbn1YEU.png "002.png") -->
 
 ↑ 女主画像（雾）
 
-![003.png](https://s2.loli.net/2022/02/27/Sj2EPJpDK8ryUoi.png "003.png")
+![003.png](003.png "003.png")
+<!-- ![003.png](https://s2.loli.net/2022/02/27/Sj2EPJpDK8ryUoi.png "003.png") -->
 
 结果的结果，我可能只是「不知道想要什么」罢了；
 

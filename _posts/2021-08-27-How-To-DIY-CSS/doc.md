@@ -29,11 +29,13 @@ alias: 20190705015
 
 此种方式打开时，会自动在控制台的「元素」选项卡内定位到右键操作时鼠标所指向的元素；「图 2」
 
-![001.png](https://i.loli.net/2021/08/27/M9QW2DilxaqnIpm.png "001.png")
+![001.png](001.png "001.png")
+<!-- ![001.png](https://i.loli.net/2021/08/27/M9QW2DilxaqnIpm.png "001.png") -->
 
 图 1 ↑
 
-![002.png](https://i.loli.net/2021/08/27/wPWKOeRMs6kvI4u.png "002.png")
+![002.png](002.png "002.png")
+<!-- ![002.png](https://i.loli.net/2021/08/27/wPWKOeRMs6kvI4u.png "002.png") -->
 
 图 2 ↑
 
@@ -49,7 +51,8 @@ alias: 20190705015
 
 追加的样式会覆盖已有定义，主题升级也不会被重置；
 
-![003.png](https://i.loli.net/2021/08/27/dpCYxEvRgVWhubj.png "003.png")
+![003.png](003.png "003.png")
+<!-- ![003.png](https://i.loli.net/2021/08/27/dpCYxEvRgVWhubj.png "003.png") -->
 
 图 3 ↑
 
@@ -85,11 +88,13 @@ a.a-color, .a-color a {
 
 「图 5」`div.media.slide-info`：`.media`同样是前端组件，但是`.slide-info`，英文单词「slide」在网页前端语境下通常就是指「幻灯片」，虽然也有存在多处幻灯片的情况，然而相对容易直接观察求证，另外也可以通过组合多级选择器尽量避免非预期的影响；
 
-![004.png](https://i.loli.net/2021/08/27/wdSyfK7kBnGraqZ.png "004.png")
+![004.png](004.png "004.png")
+<!-- ![004.png](https://i.loli.net/2021/08/27/wdSyfK7kBnGraqZ.png "004.png") -->
 
 图 4 ↑
 
-![005.png](https://i.loli.net/2021/08/27/YufkalnKIB3dAmH.png "005.png")
+![005.png](005.png "005.png")
+<!-- ![005.png](https://i.loli.net/2021/08/27/YufkalnKIB3dAmH.png "005.png") -->
 
 图 5 ↑
 
@@ -115,6 +120,7 @@ a.a-color, .a-color a {
 
 另「:hov」「.cls」两个按钮我竟然才注意到，会是非常有用的功能，一直都不知道这里有快捷入口；
 
-![003.png](https://i.loli.net/2021/08/27/dpCYxEvRgVWhubj.png "003.png")
+![003.png](003.png "003.png")
+<!-- ![003.png](https://i.loli.net/2021/08/27/dpCYxEvRgVWhubj.png "003.png") -->
 
 图 3 ↑

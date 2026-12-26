@@ -25,14 +25,14 @@ alias: 20130316783
 
 使用 IIS 部署的站点在遇到 500 错误时默认并不会给出具体的错误排查信息，可通过「Internet Information Service(IIS)管理器」进行相应设置以开启「详细错误」选项；
 
-<!-- ![001.png](001.png) -->
-![001.png](https://s2.loli.net/2021/12/06/3avZTARps5XKmcg.png "001.png")
+![001.png](001.png "001.png")
+<!-- ![001.png](https://s2.loli.net/2021/12/06/3avZTARps5XKmcg.png "001.png") -->
 
-<!-- ![002.png](002.png) -->
-![002.png](https://s2.loli.net/2021/12/06/NYR6BHVqTElLavJ.png "002.png")
+![002.png](002.png "002.png")
+<!-- ![002.png](https://s2.loli.net/2021/12/06/NYR6BHVqTElLavJ.png "002.png") -->
 
-<!-- ![003.png](003.png) -->
-![003.png](https://s2.loli.net/2021/12/06/iWyhrwSkUlpFoVs.png "003.png")
+![003.png](003.png "003.png")
+<!-- ![003.png](https://s2.loli.net/2021/12/06/iWyhrwSkUlpFoVs.png "003.png") -->
 
 上边是能直接操作 IIS 控制台的方式，对于虚拟主机，需要配置 web.config 文件：
 
