@@ -38,20 +38,24 @@ jianshu: https://www.jianshu.com/p/67b97eac7811
 
 在「分区盘符」上「右键」→`属性`→`硬件`，进入「虚拟 CD 分区」的`属性` ↓↓
 
-![001](https://i.loli.net/2020/12/23/Ssw2pOMZkYHdhEm.png "001")
+![001](001.png "001")
+<!-- ![001](https://i.loli.net/2020/12/23/Ssw2pOMZkYHdhEm.png "001") -->
 
 「点击」`改变设置` ↓↓
 
-![002](https://i.loli.net/2020/12/23/Z41holzxPsiMu2X.png "002")
+![002](002.png "002")
+<!-- ![002](https://i.loli.net/2020/12/23/Z41holzxPsiMu2X.png "002") -->
 
 `驱动程序`→`禁用设备`→`确定` ↓↓
 
-![003](https://i.loli.net/2020/12/23/mZMwRseUtHYpgAh.png "003")
+![003](003.png "003")
+<!-- ![003](https://i.loli.net/2020/12/23/mZMwRseUtHYpgAh.png "003") -->
 
 
 报毒提示 ↓↓
 
-![000](https://i.loli.net/2020/12/23/NFHJOoMrQGD4XY6.png "000")
+![000](000.png "000")
+<!-- ![000](https://i.loli.net/2020/12/23/NFHJOoMrQGD4XY6.png "000") -->
 
 ### 其他
 

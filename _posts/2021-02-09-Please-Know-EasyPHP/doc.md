@@ -50,13 +50,17 @@ EasyPHP 面板助手：[https://greasyfork.org/zh-CN/scripts/421520](https://gre
 
 ## 软件截图
 
-![001](https://i.loli.net/2021/04/04/fcGvT6t4J1SIdjW.png "001")
+![001](001.png "001")
+<!-- ![001](https://i.loli.net/2021/04/04/fcGvT6t4J1SIdjW.png "001") -->
 
-![002](https://i.loli.net/2021/02/10/RIg8CZLNxMPUz5s.png "002")
+![002](002.png "002")
+<!-- ![002](https://i.loli.net/2021/02/10/RIg8CZLNxMPUz5s.png "002") -->
 
-![003](https://i.loli.net/2021/02/10/NXgICx2kqAmrMBl.png "003")
+![003](003.png "003")
+<!-- ![003](https://i.loli.net/2021/02/10/NXgICx2kqAmrMBl.png "003") -->
 
-![004](https://i.loli.net/2021/02/10/y4hCNoxX2ISDeZA.png "004")
+![004](004.png "004")
+<!-- ![004](https://i.loli.net/2021/02/10/y4hCNoxX2ISDeZA.png "004") -->
 
 
 ## 官方网站 && 应用商店地址

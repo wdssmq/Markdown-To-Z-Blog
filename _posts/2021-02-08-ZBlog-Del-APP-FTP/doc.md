@@ -29,9 +29,11 @@ csdn: https://blog.csdn.net/qq_15022221/article/details/114411677
 
 3、使用 FTP 或文件管理删除定位到的插件；
 
-![001](https://i.loli.net/2021/02/08/iSUrz9MLQNBDKtj.png "001")
+![001](001.png "001")
+<!-- ![001](https://i.loli.net/2021/02/08/iSUrz9MLQNBDKtj.png "001") -->
 
-![002](https://i.loli.net/2021/02/08/nh8gQRbMUOEDNlo.png "002")
+![002](002.png "002")
+<!-- ![002](https://i.loli.net/2021/02/08/nh8gQRbMUOEDNlo.png "002") -->
 
 删除是最省事的，，实上建议改名文件夹；
 

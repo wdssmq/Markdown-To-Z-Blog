@@ -37,18 +37,18 @@ Local History - Visual Studio Marketplace：
 
 使用效果类似这样：
 
-<!-- ![001.png](001.png "001.png") -->
-![001](https://i.loli.net/2021/02/04/YRgeoW1y4vq8n7A.png "001")
+![001.png](001.png "001.png")
+<!-- ![001](https://i.loli.net/2021/02/04/YRgeoW1y4vq8n7A.png "001") -->
 
 和这样：
 
-<!-- ![002.png](002.png "002.png") -->
-![002](https://i.loli.net/2021/02/04/vyepCMhr5uYOZKN.png "002")
+![002.png](002.png "002.png")
+<!-- ![002](https://i.loli.net/2021/02/04/vyepCMhr5uYOZKN.png "002") -->
 
 对于 win10 自身，则有这个选项：
 
-<!-- ![003.png](003.png "003.png") -->
-![003](https://i.loli.net/2021/02/04/Y3bIjMCorUEAkZB.png "003")
+![003.png](003.png "003.png")
+<!-- ![003](https://i.loli.net/2021/02/04/Y3bIjMCorUEAkZB.png "003") -->
 
 其实已经有一段时间了，不知道是不是键盘略旧的原因，`ctrl + *` 相关的组合键有很大概率触发多次，所在在剪切时会先把选择的内容剪切一次，然后再剪切一次空值，粘贴时就会出现杯具。。。
 
