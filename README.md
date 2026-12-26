@@ -8,19 +8,25 @@
 
 ## 目录 -  2026 年 12 月 26 日 更新
 
+[「备忘」再再次谈系统安装「2021」](https://www.wdssmq.com/post/20120622915.html "「备忘」再再次谈系统安装「2021」")
+
+[「水坑」关于如何回答「如何备份网站」这种事](https://www.wdssmq.com/post/20180717038.html "「水坑」关于如何回答「如何备份网站」这种事")
+
 [「折腾」用手机写 Markdown 并发布到 Z-Blog](https://www.wdssmq.com/post/20210224141.html "「折腾」用手机写 Markdown 并发布到 Z-Blog")
-
-[「GM_脚本」获取 GitHub 项目文件的 jsDelivr CDN 地址「好像没啥用系列」](https://www.wdssmq.com/post/20210724854.html "「GM_脚本」获取 GitHub 项目文件的 jsDelivr CDN 地址「好像没啥用系列」")
-
-[「言说」什么也不想要 vs 不知道想要什么](https://www.wdssmq.com/post/20130802195.html "「言说」什么也不想要 vs 不知道想要什么")
 
 [「折腾」VSCode 语法高亮探索](https://www.wdssmq.com/post/20210316815.html "「折腾」VSCode 语法高亮探索")
 
+[「备忘」win10 + IIS + PHP + MySQL](https://www.wdssmq.com/post/20210705807.html "「备忘」win10 + IIS + PHP + MySQL")
+
+[「言说」什么也不想要 vs 不知道想要什么](https://www.wdssmq.com/post/20130802195.html "「言说」什么也不想要 vs 不知道想要什么")
+
 [「水坑」如何正确的自定义 CSS 样式](https://www.wdssmq.com/post/20190705015.html "「水坑」如何正确的自定义 CSS 样式")
 
-[「折腾」麦沃硬盘盒报毒的应对方案](https://www.wdssmq.com/post/20130726899.html "「折腾」麦沃硬盘盒报毒的应对方案")
-
 [「水坑」IIS 部署站点 500 错误排查](https://www.wdssmq.com/post/20130316783.html "「水坑」IIS 部署站点 500 错误排查")
+
+[「GM_脚本」获取 GitHub 项目文件的 jsDelivr CDN 地址「好像没啥用系列」](https://www.wdssmq.com/post/20210724854.html "「GM_脚本」获取 GitHub 项目文件的 jsDelivr CDN 地址「好像没啥用系列」")
+
+[「折腾」麦沃硬盘盒报毒的应对方案](https://www.wdssmq.com/post/20130726899.html "「折腾」麦沃硬盘盒报毒的应对方案")
 
 [「折腾」使用 Quicker 拆分文件到子文件夹](https://www.wdssmq.com/post/20120827310.html "「折腾」使用 Quicker 拆分文件到子文件夹")
 
@@ -42,15 +48,15 @@
 
 [不被需要的碎碎念「无力吐槽」](https://www.wdssmq.com/post/20140829101.html "不被需要的碎碎念「无力吐槽」")
 
-[「备忘」Git 部署到 FTP](https://www.wdssmq.com/post/20150922705.html "「备忘」Git 部署到 FTP")
-
 [「VSCode 笔记」Git: Host key verification failed](https://www.wdssmq.com/post/20201216004.html "「VSCode 笔记」Git: Host key verification failed")
+
+[「备忘」Git 部署到 FTP](https://www.wdssmq.com/post/20150922705.html "「备忘」Git 部署到 FTP")
 
 [「折腾」VSCode 远程开发配置（Remote Development）](https://www.wdssmq.com/post/20201120519.html "「折腾」VSCode 远程开发配置（Remote Development）")
 
-[合并了 Typecho 文章到 Z-Blog](https://www.wdssmq.com/post/20200905897.html "合并了 Typecho 文章到 Z-Blog")
-
 [「图说」右键菜单栏工具什么的「2022-05」](https://www.wdssmq.com/post/20120915760.html "「图说」右键菜单栏工具什么的「2022-05」")
+
+[合并了 Typecho 文章到 Z-Blog](https://www.wdssmq.com/post/20200905897.html "合并了 Typecho 文章到 Z-Blog")
 
 [「备忘」那些需要全局安装的 node 包](https://www.wdssmq.com/post/20230103270.html "「备忘」那些需要全局安装的 node 包")
 
@@ -74,13 +80,7 @@
 
 [「真·碎碎念」2021/08/23 ~ 2021/08/29](https://www.wdssmq.com/post/20200620382.html "「真·碎碎念」2021/08/23 ~ 2021/08/29")
 
-[「真·碎碎念」2021/07/05 ~ 2021/07/11](https://www.wdssmq.com/post/20100330322.html "「真·碎碎念」2021/07/05 ~ 2021/07/11")
-
 [「真·碎碎念」2021-07-28「特别篇」](https://www.wdssmq.com/post/20120641176.html "「真·碎碎念」2021-07-28「特别篇」")
-
-[「真·碎碎念」2022/01/24 ~ 2022/02/27](https://www.wdssmq.com/post/20190705014.html "「真·碎碎念」2022/01/24 ~ 2022/02/27")
-
-[「真·碎碎念」2021/08/09 ~ 2021/08/15](https://www.wdssmq.com/post/20210216108.html "「真·碎碎念」2021/08/09 ~ 2021/08/15")
 
 ---end---
 
