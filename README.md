@@ -8,6 +8,8 @@
 
 ## 目录 -  2026 年 12 月 26 日 更新
 
+[「备忘」win10 + IIS + PHP + MySQL](https://www.wdssmq.com/post/20210705807.html "「备忘」win10 + IIS + PHP + MySQL")
+
 [「折腾」GM_脚本修改 bilibili 番剧链接为我的追番](https://www.wdssmq.com/post/20100222433.html "「折腾」GM_脚本修改 bilibili 番剧链接为我的追番")
 
 [「折腾」麦沃硬盘盒报毒的应对方案](https://www.wdssmq.com/post/20130726899.html "「折腾」麦沃硬盘盒报毒的应对方案")
@@ -27,8 +29,6 @@
 [「水坑」关于如何回答「如何备份网站」这种事](https://www.wdssmq.com/post/20180717038.html "「水坑」关于如何回答「如何备份网站」这种事")
 
 [「折腾」VSCode 语法高亮探索](https://www.wdssmq.com/post/20210316815.html "「折腾」VSCode 语法高亮探索")
-
-[「备忘」win10 + IIS + PHP + MySQL](https://www.wdssmq.com/post/20210705807.html "「备忘」win10 + IIS + PHP + MySQL")
 
 [「言说」什么也不想要 vs 不知道想要什么](https://www.wdssmq.com/post/20130802195.html "「言说」什么也不想要 vs 不知道想要什么")
 
