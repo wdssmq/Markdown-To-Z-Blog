@@ -38,7 +38,7 @@ alias: 20210705807
 ![001.png](001.png "001.png")
 <!-- ![001.png](https://i.loli.net/2021/07/27/NqwJDRnU7VegKtb.png "001.png") -->
 ![002.png](002.png "002.png")
-<!-- ![002.png](https://i.loli.net/2021/07/27/D4L7T6gHGulBxvh.png "002.png") -->
+<!-- ![002.png](https://i.loli.net/2021/07/27/SpG1WyIXeuZV78d.png "002.png") -->
 
 
 ### 创建站点
@@ -52,11 +52,11 @@ alias: 20210705807
 > 由于扩展配置问题而无法提供您请求的页面。如果该页面是脚本，请添加处理程序。如果应下载文件，请添加 MIME 映射。
 
 ![003.png](003.png "003.png")
-<!-- ![003.png](https://i.loli.net/2021/07/27/O4t7bPk9mzLMfCQ.png "003.png") -->
+<!-- ![003.png](https://i.loli.net/2021/07/27/D4L7T6gHGulBxvh.png "003.png") -->
 ![004.png](004.png "004.png")
-<!-- ![004.png](https://i.loli.net/2021/07/27/SpG1WyIXeuZV78d.png "004.png") -->
+<!-- ![004.png](https://i.loli.net/2021/07/27/O4t7bPk9mzLMfCQ.png "004.png") -->
 ![005.png](005.png "005.png")
-<!-- ![005.png](https://i.loli.net/2021/07/27/TvAP4zbkdxLlSpH.png "005.png") -->
+<!-- ![005.png](https://i.loli.net/2021/07/27/prnFJl6y1NvZGPo.png "005.png") -->
 
 
 ### PHP 安装和配置
@@ -71,7 +71,7 @@ alias: 20210705807
     - 可添加多个版本供切换使用；
 
 ![006.png](006.png "006.png")
-<!-- ![006.png](https://i.loli.net/2021/07/27/prnFJl6y1NvZGPo.png "006.png") -->
+<!-- ![006.png](https://i.loli.net/2021/07/27/TvAP4zbkdxLlSpH.png "006.png") -->
 ![007.png](007.png "007.png")
 <!-- ![007.png](https://i.loli.net/2021/07/27/fecKASUltNEhgH8.png "007.png") -->
 
@@ -101,9 +101,9 @@ alias: 20210705807
 ![015.png](015.png "015.png")
 <!-- ![015.png](https://i.loli.net/2021/07/27/b59FeDZHpENic1W.png "015.png") -->
 ![016.png](016.png "016.png")
-<!-- ![016.png](https://i.loli.net/2021/07/27/b85jnB2H7oySzth.png "016.png") -->
+<!-- ![016.png](https://i.loli.net/2021/07/27/3TCOtDWXPNFEe4K.png "016.png") -->
 ![017.png](017.png "017.png")
-<!-- ![017.png](https://i.loli.net/2021/07/27/3TCOtDWXPNFEe4K.png "017.png") -->
+<!-- ![017.png](https://i.loli.net/2021/07/27/b85jnB2H7oySzth.png "017.png") -->
 ![018.png](018.png "018.png")
 <!-- ![018.png](https://i.loli.net/2021/07/27/Khqg2MkzVodp3DE.png "018.png") -->
 
